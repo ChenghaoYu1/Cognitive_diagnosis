@@ -1,0 +1,6 @@
+﻿student_id,theta_mean,正确率,优势属性,薄弱属性,报告路径
+student_051,1.6567,1.0,应用、分析、创造,理解、评价、记忆,D:\aaa\lengqidong\outputs\reports\diagnosis_report_student_051.md
+student_029,0.2049,0.5636,理解、应用、分析,记忆、评价、创造,D:\aaa\lengqidong\outputs\reports\diagnosis_report_student_029.md
+student_049,-0.2495,0.4182,应用、理解、分析,记忆、评价、创造,D:\aaa\lengqidong\outputs\reports\diagnosis_report_student_049.md
+student_074,-1.7135,0.1091,记忆、应用、理解,创造、评价、分析,D:\aaa\lengqidong\outputs\reports\diagnosis_report_student_074.md
+student_001,-0.241,0.3545,创造、评价、分析,应用、理解、记忆,D:\aaa\lengqidong\outputs\reports\diagnosis_report_student_001.md

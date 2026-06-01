@@ -1,0 +1,5 @@
+noise_level,DINA_attr_acc,G-DINA_attr_acc,NeuralCDM_attr_acc,wDINA_attr_acc,Conf-NeuralCDM_attr_acc
+0,0.6517,0.5517,0.6617,0.6550,0.5650
+10,0.6200,0.5617,0.6517,0.6167,0.5467
+20,0.5717,0.5567,0.6500,0.5850,0.5217
+30,0.5900,0.5350,0.6317,0.5917,0.5067

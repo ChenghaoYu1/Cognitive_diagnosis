@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "params_source": "initial",
+  "n_students": 100,
+  "n_items": 110,
+  "overall_correct_rate": 0.5496,
+  "theta_correlation": {
+    "r": 0.8394,
+    "p": 0.0,
+    "pass": true
+  },
+  "b_correlation": {
+    "r": -0.9296,
+    "p": 0.0,
+    "pass": true
+  },
+  "theta_group_rates": {
+    "low": 0.2329004329004329,
+    "mid": 0.5475073313782991,
+    "high": 0.948663101604278
+  },
+  "difficulty_group_rates": {
+    "easy": 0.7607407407407407,
+    "medium": 0.5272,
+    "hard": 0.4109090909090909
+  },
+  "checks": {
+    "correct_rate_in_range": true,
+    "theta_correlation_ok": true,
+    "b_correlation_ok": true,
+    "theta_monotonic": true,
+    "difficulty_monotonic": true
+  },
+  "all_pass": true
+}

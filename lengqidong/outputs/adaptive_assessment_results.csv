@@ -1,0 +1,3 @@
+student_id,memory,comprehension,application,analysis,evaluation,creation,memory_confirmed,comprehension_confirmed,application_confirmed,analysis_confirmed,evaluation_confirmed,creation_confirmed,converged,n_items_used,mae,rmse
+student_000,0.5676033972369552,0.5611912906151947,0.5217095065825654,0.4341275820008884,0.4347854325030613,0.5335402803186442,True,True,True,True,True,True,True,6,0.0525219100415682,0.0555322154427873
+student_000,0.4239554143552826,0.42215602544373276,0.4574386229551757,0.4524736865362202,0.4556009873283786,0.4503776362367857,True,True,True,True,True,True,True,6,0.05633293785740407,0.058232774247935694

@@ -1,0 +1,14 @@
+model:
+  name: "deepseek-ai/DeepSeek-V4-Flash"
+  api_base: "https://api.siliconflow.cn/v1"
+  api_key: "sk-umesnjymhpzmngnccbltqjllsnxvpkgsgaehkvdqmeywdhhq"
+  api_key_env: "SILICON_FLOW_API_KEY"
+  temperature: 0.5
+  max_tokens: 2000
+
+generation:
+  n_items: 24
+  max_retries: 2
+  concurrency: 5
+  min_evaluation_score: 0.6
+  min_creation_score: 0.6

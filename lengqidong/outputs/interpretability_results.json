@@ -1,0 +1,169 @@
+{
+  "monotonicity": {
+    "真实掌握(基准)": {
+      "memory": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "comprehension": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "application": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "analysis": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "evaluation": {
+        "tau": -0.2,
+        "p_value": 0.816667
+      },
+      "creation": {
+        "tau": -0.2,
+        "p_value": 0.816667
+      }
+    },
+    "DINA": {
+      "memory": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "comprehension": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "application": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "analysis": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "evaluation": {
+        "tau": 0.4,
+        "p_value": 0.483333
+      },
+      "creation": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      }
+    },
+    "G-DINA": {
+      "memory": {
+        "tau": 0.4,
+        "p_value": 0.483333
+      },
+      "comprehension": {
+        "tau": 0.4,
+        "p_value": 0.483333
+      },
+      "application": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "analysis": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "evaluation": {
+        "tau": 0.4,
+        "p_value": 0.483333
+      },
+      "creation": {
+        "tau": 0.527,
+        "p_value": 0.206507
+      }
+    },
+    "wDINA": {
+      "memory": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "comprehension": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "application": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "analysis": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "evaluation": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "creation": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      }
+    },
+    "NeuralCDM": {
+      "memory": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "comprehension": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "application": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "analysis": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "evaluation": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "creation": {
+        "tau": 0.0,
+        "p_value": 1.0
+      }
+    },
+    "Conf-NeuralCDM": {
+      "memory": {
+        "tau": 0.6,
+        "p_value": 0.233333
+      },
+      "comprehension": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "application": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "analysis": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      },
+      "evaluation": {
+        "tau": 1.0,
+        "p_value": 0.016667
+      },
+      "creation": {
+        "tau": 0.8,
+        "p_value": 0.083333
+      }
+    }
+  },
+  "effect_consistency": {
+    "n_total": 660,
+    "n_ok": 608,
+    "n_overestimated": 17,
+    "n_missed": 35,
+    "ok_rate": 0.9212121212121213,
+    "spearman_rho": 0.6174,
+    "spearman_p": 0.0
+  }
+}

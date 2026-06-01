@@ -1,0 +1,7 @@
+condition,description,model,rmse,attr_acc
+A0,完整模型（基准）,wDINA,0.1665,0.625
+A1,移除软权重,wDINA,0.172,0.6517
+A3,移除软权重 +20%噪声,wDINA,0.2024,0.595
+A0,完整模型（基准）,Conf-NeuralCDM,0.1841,0.5967
+A2,移除软权重,Conf-NeuralCDM,0.1969,0.545
+A4,移除软权重 +20%噪声,Conf-NeuralCDM,0.2149,0.485
